@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEYMUR - Listem</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="navbar-wrapper">
+
+            <div class="logo-wrapper">
+                <h1 class="logo">CEYMUR</h1>
+            </div>
+
+            <div class="menu-container">
+                <ul class="menu-list">
+
+                    <li class="menu-list-item">
+                        <a href="index.html">Ana Sayfa</a>
+                    </li>
+
+                    <li class="menu-list-item">
+                        <a href="filmler.html">Filmler</a>
+                    </li>
+
+                    <li class="menu-list-item">
+                        <a href="diziler.html">Diziler</a>
+                    </li>
+
+                    <li class="menu-list-item active">
+                        <a href="listem.html">Listem</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="all-movies">
+
+        <h1>İZLEME LİSTEM</h1>
+
+        <p class="list-desc">
+            İzlemek istediğin film ve diziler burada!
+        </p>
+
+        <div class="movie-grid" id="kayitliListe">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        listeyiGoster();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kim İzliyor?</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #141414;
+      color: white;
+      font-family: sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      font-weight: normal;
+    }
+
+    .profiller-kapsayici {
+      display: flex;
+      gap: 35px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .profil-karti {
+      text-decoration: none;
+      color: #808080;
+      text-align: center;
+      transition: transform 0.2s, color 0.2s;
+    }
+
+    .profil-karti:hover {
+      transform: scale(1.1);
+      color: white;
+    }
+
+    .profil-karti img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%; 
+      object-fit: cover;
+      border: 3px solid transparent;
+      margin-bottom: 12px;
+      transition: border-color 0.2s;
+    }
+
+    .profil-karti:hover img {
+      border-color: white;
+    }
+
+    .profil-karti p {
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Kim İzliyor?</h2>
+
+  <div class="profiller-kapsayici">
+   
+    <a href="index.html" class="profil-karti">
+      <img src="dissiz.jpg" alt="Yağmur">
+      <p>Yağmur</p>
+    </a>
+
+    
+    <a href="index.html" class="profil-karti">
+      <img src="Aang_img.webp" alt="Ceylin">
+      <p>Ceylin</p>
+    </a>
+
+   
+   
+  </div>
+
+</body>
+</html>
